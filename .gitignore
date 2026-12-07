@@ -6,3 +6,6 @@ __pycache__/
 .idea/
 *.zip
 dist/
+
+# Claude Code local config
+.claude/
